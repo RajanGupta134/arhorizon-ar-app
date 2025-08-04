@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:8080/api'; // adjust if backend is hosted
+const BASE_URL = 'https://arhorizon-ar-app-1.onrender.com/api'
 
 export const fetchQR = async (url) => {
   const res = await axios.get(`${BASE_URL}/analytics/qr`, {

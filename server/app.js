@@ -7,12 +7,7 @@ import analyticsRoutes from "./routes/analyticsRoutes.js"; // ✅ Extension zaro
 
 const app = express();
 
-app.use(cors(
-  {
-    origin: process.env.FRONTEND_URL, // ✅ React app ka URL
-    credentials: true, // ✅ Cookies ya credentials allow karne ke liye
-  }
-));
+app.use(cors());
 app.use(express.json());
 app.use(morgan("dev"));
 
