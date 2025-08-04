@@ -5,7 +5,7 @@ const QRCodeDisplay = () => {
   const [qr, setQr] = useState('');
 
   useEffect(() => {
-    fetchQR('https://go.acciojob.com').then(setQr); // hosted frontend URL
+    fetchQR('https://imaginative-hamster-c196b6.netlify.app').then(setQr); // hosted frontend URL
   }, []);
 
   return (
